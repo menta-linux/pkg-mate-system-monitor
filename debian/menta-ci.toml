@@ -1,0 +1,3 @@
+schema_version = 1
+release_policy = "releases"
+upstream_url = "https://github.com/mate-desktop/mate-system-monitor"
